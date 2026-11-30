@@ -68,8 +68,6 @@ Bienvenue sur mon profil GitHub ! Voici un aperçu de ce que je fais.
 
 ![YR72dpi's Repos Contributions](https://ghchart.rshah.org/YR72dpi)
 
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/YR72dpi?cardType=level&theme=default&preferLogin=false&border=false)](https://git.io/awesome-stats-card)
-
 </section>
 
 ---
